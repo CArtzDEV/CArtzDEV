@@ -143,3 +143,18 @@
       color: #58a6ff;
       border-color: rgba(56, 139, 253, 0.4);
     }
+
+    .chatr-ui-btn {
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #f8fafc;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    .chatr-ui-btn:hover {
+      background: #334155;
+    }
